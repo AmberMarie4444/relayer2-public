@@ -13,7 +13,7 @@ require (
 	github.com/aurora-is-near/near-api-go v0.0.14
 	github.com/aurora-is-near/relayer2-base v1.1.7
 	github.com/btcsuite/btcutil v1.0.2
-	github.com/buger/jsonparser v1.1.1
+	github.com/buger/jsonparser v1.1.2
 	github.com/ethereum/go-ethereum v1.10.25
 	github.com/google/uuid v1.3.0
 	github.com/json-iterator/go v1.1.12
